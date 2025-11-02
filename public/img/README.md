@@ -1,22 +1,39 @@
-# Public Assets
+# Public Assets - Image Directory
 
-## Required Images
+## 📸 Project Images
 
-Please add the following images to this directory:
+This directory contains placeholder images for the AHE Technology website.
 
-1. **favicon.ico** - Website favicon (16x16 or 32x32)
-2. **og.jpg** - Open Graph image (1200x630px) for social media sharing
-3. **apple-touch-icon.png** - Apple touch icon (180x180px)
-4. **logo.png** - Company logo for structured data (optional, recommended)
+### Current Placeholder Images (SVG format):
 
-## Current Status
+- `project1.svg` - Surveyors with GPS equipment (1280×720)
+- `project2.svg` - GPR scanning on pavement (1280×720)  
+- `project3.svg` - Fiber-optic utility mapping concept (1280×720)
 
-Currently using Unsplash placeholder images for content. Replace with your actual project images when available.
+### 🔧 Replacement Instructions
 
-## Notes
+**IMPORTANT:** These are SVG placeholder images. For production:
 
-- The `og.jpg` image should be placed in `/public/og.jpg` (not in `/public/img/`)
-- Favicon should be at `/public/favicon.ico`
-- Apple touch icon should be at `/public/apple-touch-icon.png`
+1. Replace with actual AHE fieldwork photos when available
+2. Recommended formats: JPG or WebP
+3. Recommended size: 1280×720px (16:9 aspect ratio)
+4. Optimize images before uploading (compress for web)
 
-These files are referenced in `app/layout.js` for SEO and social sharing.
+### Image Naming Convention
+
+- Use descriptive names: `project-[description].jpg`
+- Examples: `project-tnb-substation.jpg`, `project-fiber-survey.jpg`
+- Update image references in:
+  - `app/projects/page.jsx`
+  - `app/page.jsx` (home page project preview)
+
+### Image Sources
+
+Current images use Unsplash placeholders in code. Replace URLs in components/pages:
+- Surveying/engineering equipment photos
+- Field work photography
+- Project site documentation
+
+### Note
+
+The SVG files here serve as visual placeholders. The website currently uses Unsplash images directly in the code. When replacing, update the image URLs in the respective component/page files.
