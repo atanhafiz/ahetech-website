@@ -1,0 +1,21 @@
+{
+  "name": "AHE Technology Sdn Bhd",
+  "short_name": "AHE Technology",
+  "description": "Land Surveying, Underground Utility Mapping, and 3D Modeling Services",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F8FB",
+  "theme_color": "#57A0E5",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
